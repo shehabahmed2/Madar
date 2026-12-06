@@ -6,9 +6,9 @@ Madar | مدار
 Graduation project for the **Digital Egypt Pioneers Initiative (DEPI)**  
 **Track:** Management & ERP - Google Project Management
 
-**Project package:** [Open the Google Drive folder][madar-drive]
+**Project package:** [Open the Google Drive folder]https://drive.google.com/file/d/1cF5XyMz8VI88SxjILYoSXSLDstpbOqOh/view?usp=sharing
 
-![Madar infographic showing the retail problem, core features, local architecture, project roadmap, and deliverables](assets/madar-infographic.png)
+![Madar infographic showing the retail problem, core features, local architecture, project roadmap, and deliverables](madar-infographic.png)
 
 ## 🌟 Overview
 
