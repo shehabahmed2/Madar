@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/35948688/README.md)
 # Madar# Madar | مدار
 
 **Arabic point-of-sale and inventory system for clothing stores**
