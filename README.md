@@ -61,4 +61,4 @@ The project plan allocated **240 work hours** and **20 contingency hours**.
 
 [Open the Madar project folder][madar-drive] for the system package, project management documents, final report, presentation, test records, user guide, and infographic.
 
-[madar-drive]: [PASTE_GOOGLE_DRIVE_LINK_HERE](https://drive.google.com/file/d/1cF5XyMz8VI88SxjILYoSXSLDstpbOqOh/view?usp=sharing)
+[madar-drive]:  https://drive.google.com/file/d/1cF5XyMz8VI88SxjILYoSXSLDstpbOqOh/view?usp=sharing
