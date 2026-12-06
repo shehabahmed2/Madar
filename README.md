@@ -1,4 +1,5 @@
-# Madar# Madar | مدار
+# Madar# 
+Madar | مدار
 
 **Arabic point-of-sale and inventory system for clothing stores**
 
